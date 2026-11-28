@@ -1,0 +1,183 @@
+{
+  "alfa": 0.05,
+  "estimador": {
+    "elegido": "rf+mlp",
+    "candidatos": {
+      "rf": {
+        "nll": 0.2733635428781823,
+        "brier": 0.12201402413762431
+      },
+      "rf+mlp": {
+        "nll": 0.1821225576313625,
+        "brier": 0.07599738254735643
+      }
+    }
+  },
+  "factor_costos": 0.5,
+  "sensibilidad_costos_validacion": {
+    "0.25": {
+      "datos_completos": {
+        "accuracy": 0.9101123595505618,
+        "subtriaje": 0.020599250936329586,
+        "sobretriaje": 0.06928838951310862,
+        "graves_detectados": 0.9953917050691244,
+        "subtriaje_en_graves": 0.004608294930875576
+      },
+      "faltan_1_o_2": {
+        "accuracy": 0.8586142322097379,
+        "subtriaje": 0.03651685393258427,
+        "sobretriaje": 0.10486891385767791,
+        "graves_detectados": 0.9585253456221198,
+        "subtriaje_en_graves": 0.041474654377880185
+      }
+    },
+    "0.5": {
+      "datos_completos": {
+        "accuracy": 0.897003745318352,
+        "subtriaje": 0.0056179775280898875,
+        "sobretriaje": 0.09737827715355805,
+        "graves_detectados": 1.0,
+        "subtriaje_en_graves": 0.0
+      },
+      "faltan_1_o_2": {
+        "accuracy": 0.7837078651685393,
+        "subtriaje": 0.010299625468164793,
+        "sobretriaje": 0.20599250936329588,
+        "graves_detectados": 0.9953917050691244,
+        "subtriaje_en_graves": 0.004608294930875576
+      }
+    },
+    "1.0": {
+      "datos_completos": {
+        "accuracy": 0.8305243445692884,
+        "subtriaje": 0.0018726591760299626,
+        "sobretriaje": 0.16760299625468164,
+        "graves_detectados": 1.0,
+        "subtriaje_en_graves": 0.0
+      },
+      "faltan_1_o_2": {
+        "accuracy": 0.6348314606741573,
+        "subtriaje": 0.0028089887640449437,
+        "sobretriaje": 0.36235955056179775,
+        "graves_detectados": 1.0,
+        "subtriaje_en_graves": 0.0
+      }
+    },
+    "2.0": {
+      "datos_completos": {
+        "accuracy": 0.6666666666666666,
+        "subtriaje": 0.0,
+        "sobretriaje": 0.3333333333333333,
+        "graves_detectados": 1.0,
+        "subtriaje_en_graves": 0.0
+      },
+      "faltan_1_o_2": {
+        "accuracy": 0.449438202247191,
+        "subtriaje": 0.0,
+        "sobretriaje": 0.550561797752809,
+        "graves_detectados": 1.0,
+        "subtriaje_en_graves": 0.0
+      }
+    },
+    "4.0": {
+      "datos_completos": {
+        "accuracy": 0.5168539325842697,
+        "subtriaje": 0.0,
+        "sobretriaje": 0.48314606741573035,
+        "graves_detectados": 1.0,
+        "subtriaje_en_graves": 0.0
+      },
+      "faltan_1_o_2": {
+        "accuracy": 0.31179775280898875,
+        "subtriaje": 0.0,
+        "sobretriaje": 0.6882022471910112,
+        "graves_detectados": 1.0,
+        "subtriaje_en_graves": 0.0
+      }
+    }
+  },
+  "q": {
+    "0": 0.7693578353189355,
+    "1-2": 0.7606204230753123,
+    "3+": 0.8629918912708123
+  },
+  "prueba_por_signos_vitales_faltantes": {
+    "0": {
+      "accuracy": 0.8941947565543071,
+      "subtriaje": 0.0056179775280898875,
+      "sobretriaje": 0.10018726591760299,
+      "graves_detectados": 1.0,
+      "subtriaje_en_graves": 0.0,
+      "cobertura": 0.9597378277153558,
+      "tamano_conjunto": 1.1282771535580525,
+      "conjunto_un_solo_nivel": 0.8754681647940075
+    },
+    "1": {
+      "accuracy": 0.797752808988764,
+      "subtriaje": 0.012172284644194757,
+      "sobretriaje": 0.1900749063670412,
+      "graves_detectados": 1.0,
+      "subtriaje_en_graves": 0.0,
+      "cobertura": 0.9531835205992509,
+      "tamano_conjunto": 1.2649812734082397,
+      "conjunto_un_solo_nivel": 0.7415730337078652
+    },
+    "2": {
+      "accuracy": 0.7425093632958801,
+      "subtriaje": 0.010299625468164793,
+      "sobretriaje": 0.24719101123595505,
+      "graves_detectados": 0.9953703703703703,
+      "subtriaje_en_graves": 0.004629629629629629,
+      "cobertura": 0.9531835205992509,
+      "tamano_conjunto": 1.3764044943820224,
+      "conjunto_un_solo_nivel": 0.6451310861423221
+    },
+    "3": {
+      "accuracy": 0.6610486891385767,
+      "subtriaje": 0.02153558052434457,
+      "sobretriaje": 0.31741573033707865,
+      "graves_detectados": 0.9814814814814815,
+      "subtriaje_en_graves": 0.027777777777777776,
+      "cobertura": 0.9634831460674157,
+      "tamano_conjunto": 1.7387640449438202,
+      "conjunto_un_solo_nivel": 0.38108614232209737
+    },
+    "6": {
+      "accuracy": 0.5720973782771536,
+      "subtriaje": 0.035580524344569285,
+      "sobretriaje": 0.39232209737827717,
+      "graves_detectados": 0.9166666666666666,
+      "subtriaje_en_graves": 0.08333333333333333,
+      "cobertura": 0.9400749063670412,
+      "tamano_conjunto": 1.9260299625468165,
+      "conjunto_un_solo_nivel": 0.3089887640449438
+    },
+    "referencia_rf_reglas_argmax": {
+      "accuracy": 0.9250936329588015,
+      "subtriaje": 0.02153558052434457,
+      "sobretriaje": 0.05337078651685393,
+      "graves_detectados": 0.9814814814814815,
+      "subtriaje_en_graves": 0.018518518518518517
+    }
+  },
+  "valor_informacion_2_faltantes": {
+    "casos": 1068,
+    "sin_medir_nada": {
+      "costo_real_medio": 0.3342696629213483,
+      "accuracy": 0.7462546816479401,
+      "tamano_conjunto": 1.3895131086142323
+    },
+    "midiendo_lo_sugerido": {
+      "costo_real_medio": 0.21161048689138576,
+      "accuracy": 0.8267790262172284,
+      "tamano_conjunto": 1.2275280898876404
+    },
+    "midiendo_lo_otro": {
+      "costo_real_medio": 0.28277153558052437,
+      "accuracy": 0.7762172284644194,
+      "tamano_conjunto": 1.3220973782771535
+    }
+  },
+  "casos_prueba": 1068,
+  "casos_validacion": 1068
+}

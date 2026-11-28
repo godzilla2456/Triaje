@@ -1,0 +1,21 @@
+flowchart TD
+  U[Personal de triaje<br/>navegador] -->|HTTPS| ST[Streamlit Community Cloud<br/>app/app.py: nivel en vivo]
+  ST --> AG[src/agente.py<br/>AGENTE: orquesta y registra]
+  AG -->|1. texto escrito| TXT[src/lector_texto.py<br/>señales de alarma con negaciones<br/>el personal confirma]
+  AG -->|2. validar| CON[src/consistencia.py<br/>datos que no cuadran]
+  AG -->|3. estimar| MOD[src/modelo.py<br/>RF + red neuronal<br/>completa signos faltantes con casos parecidos]
+  REG[src/reglas.py<br/>reglas clínicas] -->|mueven la probabilidad| MOD
+  MOD --> DEC[src/decision.py<br/>costo esperado asimétrico<br/>+ rango plausible 95 %]
+  MOD -->|4. qué medir primero| VOI[Valor de la información]
+  MOD -.->|solo informa,<br/>no cambia el nivel| DET[src/anomalias.py<br/>caso atípico: Isolation Forest<br/>no supervisado]
+  DET -.-> DB
+  ENC[(Encoder opcional<br/>src/encoder_motivo.py<br/>sugiere motivo, solo sube)] -.-> AG
+  DEC --> FIN{{Nivel y rango}}
+  FIN --> VIG[src/vigia.py + src/cola.py<br/>plazo efectivo, reevaluación,<br/>máx. 2 avisos]
+  VIG <--> DB[(Supabase PostgreSQL<br/>respaldo: SQLite · src/db.py)]
+  VIG -->|sube provisional<br/>nunca baja solo| PER[Personal confirma<br/>o rechaza]
+  PER --> DB
+  FIN -->|5. resumen| RES[Resumen: plantilla controlada]
+  RES -.->|opcional: solo redacción,<br/>sin nombre, nivel inmutable| LLM[(LLM)]
+  CAL[[Offline: src/calibrar.py<br/>costos y rango con validación,<br/>medición en prueba]] -.-> DEC
+  SIM[[Offline: src/simulacion_montecarlo.py<br/>Monte Carlo de políticas de cola, sintético]] -.-> VIG

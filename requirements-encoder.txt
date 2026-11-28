@@ -1,0 +1,4 @@
+# OPCIONAL: sugerencia del motivo desde el texto libre (src/encoder_motivo.py). La app funciona igual sin esto.
+# Pesado (incluye torch, cientos de MB): no lo incluyas en Streamlit Cloud salvo que lo decidas.
+-r requirements.txt
+sentence-transformers>=3.0

@@ -1,0 +1,53 @@
+{
+  "global": {
+    "n": 1068,
+    "graves": 216,
+    "accuracy": 0.8941947565543071,
+    "subtriaje_graves": 0.0,
+    "sobretriaje": 0.10018726591760299
+  },
+  "versiones": {
+    "modelo": "rf+mlp@2026-11-26",
+    "reglas": "2.0 (2026-11-25)",
+    "variables": 13
+  },
+  "por_sexo": {
+    "mujer": {
+      "n": 518,
+      "graves": 86,
+      "accuracy": 0.8861003861003861,
+      "subtriaje_graves": 0.0,
+      "sobretriaje": 0.10810810810810811
+    },
+    "hombre": {
+      "n": 550,
+      "graves": 130,
+      "accuracy": 0.9018181818181819,
+      "subtriaje_graves": 0.0,
+      "sobretriaje": 0.09272727272727273
+    }
+  },
+  "por_edad": {
+    "<40": {
+      "n": 302,
+      "graves": 15,
+      "accuracy": 0.9271523178807947,
+      "subtriaje_graves": 0.0,
+      "sobretriaje": 0.06622516556291391
+    },
+    "40-64": {
+      "n": 388,
+      "graves": 100,
+      "accuracy": 0.8917525773195877,
+      "subtriaje_graves": 0.0,
+      "sobretriaje": 0.0979381443298969
+    },
+    ">=65": {
+      "n": 378,
+      "graves": 101,
+      "accuracy": 0.8703703703703703,
+      "subtriaje_graves": 0.0,
+      "sobretriaje": 0.12962962962962962
+    }
+  }
+}

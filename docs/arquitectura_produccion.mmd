@@ -1,0 +1,18 @@
+flowchart TD
+  subgraph Clientes
+    A[Personal de triaje<br/>navegador]
+    B[Médicos<br/>pantalla de cola]
+  end
+  A & B -->|HTTPS / TLS| LB[Balanceador de carga<br/>+ WAF]
+  LB --> AUTH[Autenticación por roles<br/>SSO · enfermería, médico, admin]
+  AUTH --> API1[API REST sin estado<br/>contenedor 1]
+  AUTH --> API2[API REST sin estado<br/>contenedor N · autoescalado]
+  API1 & API2 --> ML[Servicio del modelo<br/>Random Forest + reglas + SHAP]
+  API1 & API2 --> DB[(PostgreSQL cifrado<br/>en reposo · réplica + respaldos)]
+  API1 & API2 --> Q[[Cola de mensajes<br/>picos de demanda]]
+  API1 & API2 --> AUD[(Registro de auditoría<br/>quién vio / cambió qué)]
+  ML -.-> MON[Monitoreo<br/>latencia · disponibilidad · deriva del modelo]
+  API1 & API2 -.-> MON
+  MON -.->|alertas| OPS[Equipo técnico + comité clínico]
+  classDef prop fill:#E3F0FF,stroke:#0D47A1,color:#0D47A1;
+  class LB,AUTH,API1,API2,ML,DB,Q,AUD,MON,OPS prop;

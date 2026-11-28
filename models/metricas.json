@@ -1,0 +1,78 @@
+{
+  "validacion": {
+    "accuracy": 0.9485018726591761,
+    "accuracy_balanceada": 0.9567153044412008,
+    "precision_macro": 0.9648324207731873,
+    "recall_macro": 0.9567153044412008,
+    "f1_macro": 0.9602732728459742,
+    "kappa_cuadratico": 0.96385750710667,
+    "error_medio_niveles": 0.05337078651685393,
+    "acierto_mas_menos_1": 0.99812734082397,
+    "auc_roc_ovr": 0.9963114674945024
+  },
+  "prueba": {
+    "accuracy": 0.9531835205992509,
+    "accuracy_balanceada": 0.9284347934923698,
+    "precision_macro": 0.9697952778162335,
+    "recall_macro": 0.9284347934923698,
+    "f1_macro": 0.9477875192983909,
+    "kappa_cuadratico": 0.9536369479179587,
+    "error_medio_niveles": 0.0552434456928839,
+    "acierto_mas_menos_1": 0.9915730337078652,
+    "auc_roc_ovr": 0.9974889551659454
+  },
+  "sistema": {
+    "casos_prueba": 1068,
+    "accuracy_solo_modelo": 0.9531835205992509,
+    "accuracy_modelo_reglas": 0.9232209737827716,
+    "subtriaje_graves_solo_modelo": 0.05555555555555558,
+    "subtriaje_graves_modelo_reglas": 0.046296296296296294,
+    "reglas_activadas": 0.08333333333333333,
+    "derivados_revision_humana": 0.10580524344569288,
+    "accuracy_decisiones_automaticas": 0.9455497382198953,
+    "accuracy_casos_derivados": 0.7345132743362832
+  },
+  "por_nivel": {
+    "1": {
+      "casos": 23,
+      "recall": 0.8695652173913043
+    },
+    "2": {
+      "casos": 193,
+      "recall": 0.9533678756476683
+    },
+    "3": {
+      "casos": 398,
+      "recall": 0.9547738693467337
+    },
+    "4": {
+      "casos": 394,
+      "recall": 0.9644670050761421
+    },
+    "5": {
+      "casos": 60,
+      "recall": 0.9
+    }
+  },
+  "importancias": {
+    "Chief_complain": 0.1633630849275952,
+    "Age": 0.10717908725589337,
+    "Mental": 0.10225553856089564,
+    "SBP": 0.09821670883629413,
+    "HR": 0.09730790692114369,
+    "Saturation": 0.09077118587885497,
+    "DBP": 0.08468485620634583,
+    "BT": 0.07370456642626787,
+    "NRS_pain": 0.06253475729717578,
+    "RR": 0.053137321086601165,
+    "Injury": 0.027579275504856487,
+    "Sex": 0.022844051102117378,
+    "Pain": 0.016421659995958512
+  },
+  "filas": {
+    "total": 7117,
+    "train": 4981,
+    "prueba": 1068,
+    "validacion": 1068
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "base": {
+    "llegada": {
+      "pacientes": 290.11,
+      "espera_media_min": 19.706238626907204,
+      "espera_media_graves_min": 19.027880588413428,
+      "espera_media_subtriados_min": 18.49651448208149,
+      "pct_fuera_de_plazo_real": 18.18201380258681,
+      "pct_graves_fuera_de_plazo": 46.286026269860315,
+      "n_subtriados": 3.11,
+      "replicas": 100,
+      "espera_media_graves_min_ic95": 3.4666228343111767,
+      "espera_media_subtriados_min_ic95": 3.70854466612812,
+      "pct_graves_fuera_de_plazo_ic95": 4.107277463561276
+    },
+    "nivel_estricto": {
+      "pacientes": 290.11,
+      "espera_media_min": 26.610917535711213,
+      "espera_media_graves_min": 2.8982634206666336,
+      "espera_media_subtriados_min": 68.01168384879726,
+      "pct_fuera_de_plazo_real": 12.00349294060512,
+      "pct_graves_fuera_de_plazo": 9.39269923130513,
+      "n_subtriados": 3.11,
+      "replicas": 100,
+      "espera_media_graves_min_ic95": 0.1459404907847722,
+      "espera_media_subtriados_min_ic95": 19.28272760705876,
+      "pct_graves_fuera_de_plazo_ic95": 0.9320480580314017
+    },
+    "plazo": {
+      "pacientes": 290.11,
+      "espera_media_min": 23.62922743820442,
+      "espera_media_graves_min": 2.9082513828340217,
+      "espera_media_subtriados_min": 39.01161021109475,
+      "pct_fuera_de_plazo_real": 15.507621957306469,
+      "pct_graves_fuera_de_plazo": 9.416742062479807,
+      "n_subtriados": 3.11,
+      "replicas": 100,
+      "espera_media_graves_min_ic95": 0.1538237106052301,
+      "espera_media_subtriados_min_ic95": 7.515025042457144,
+      "pct_graves_fuera_de_plazo_ic95": 0.972608044236791
+    },
+    "plazo_vigia": {
+      "pacientes": 290.11,
+      "espera_media_min": 23.551080027754264,
+      "espera_media_graves_min": 2.843717821483294,
+      "espera_media_subtriados_min": 23.59941089837997,
+      "pct_fuera_de_plazo_real": 15.310091084391859,
+      "pct_graves_fuera_de_plazo": 9.106225977462428,
+      "n_subtriados": 3.11,
+      "replicas": 100,
+      "espera_media_graves_min_ic95": 0.14117397640084414,
+      "espera_media_subtriados_min_ic95": 4.964986137609144,
+      "pct_graves_fuera_de_plazo_ic95": 0.9715245743882284
+    }
+  },
+  "mas_carga": {
+    "llegada": {
+      "pacientes": 388.15,
+      "espera_media_min": 130.51610761987038,
+      "espera_media_graves_min": 128.65342528140926,
+      "espera_media_subtriados_min": 127.09042809042809,
+      "pct_fuera_de_plazo_real": 78.94313516621432,
+      "pct_graves_fuera_de_plazo": 92.74680888148902,
+      "n_subtriados": 4.17,
+      "replicas": 100,
+      "espera_media_graves_min_ic95": 7.356594571439729,
+      "espera_media_subtriados_min_ic95": 11.119196478355077,
+      "pct_graves_fuera_de_plazo_ic95": 1.0716671473063033
+    },
+    "nivel_estricto": {
+      "pacientes": 388.15,
+      "espera_media_min": 181.86895968120226,
+      "espera_media_graves_min": 4.420747249719946,
+      "espera_media_subtriados_min": 404.23138528138526,
+      "pct_fuera_de_plazo_real": 47.30521035434849,
+      "pct_graves_fuera_de_plazo": 12.998795339058171,
+      "n_subtriados": 4.17,
+      "replicas": 100,
+      "espera_media_graves_min_ic95": 0.21196760488353444,
+      "espera_media_subtriados_min_ic95": 40.62645252066108,
+      "pct_graves_fuera_de_plazo_ic95": 1.1714111528263327
+    },
+    "plazo": {
+      "pacientes": 388.15,
+      "espera_media_min": 149.14892583190735,
+      "espera_media_graves_min": 5.331214275254658,
+      "espera_media_subtriados_min": 194.09270482603813,
+      "pct_fuera_de_plazo_real": 71.44374212941803,
+      "pct_graves_fuera_de_plazo": 13.271673409208342,
+      "n_subtriados": 4.17,
+      "replicas": 100,
+      "espera_media_graves_min_ic95": 0.5272682480211623,
+      "espera_media_subtriados_min_ic95": 15.35685960386166,
+      "pct_graves_fuera_de_plazo_ic95": 1.1820957336989584
+    },
+    "plazo_vigia": {
+      "pacientes": 388.15,
+      "espera_media_min": 148.91706954957283,
+      "espera_media_graves_min": 5.240218614282202,
+      "espera_media_subtriados_min": 162.71207712041044,
+      "pct_fuera_de_plazo_real": 71.39421318532159,
+      "pct_graves_fuera_de_plazo": 13.39882248423261,
+      "n_subtriados": 4.17,
+      "replicas": 100,
+      "espera_media_graves_min_ic95": 0.5103899438479169,
+      "espera_media_subtriados_min_ic95": 14.401622376029325,
+      "pct_graves_fuera_de_plazo_ic95": 1.129597952672807
+    }
+  },
+  "menos_medicos": {
+    "llegada": {
+      "pacientes": 290.11,
+      "espera_media_min": 194.73470953930791,
+      "espera_media_graves_min": 193.74982668550965,
+      "espera_media_subtriados_min": 186.41605301914578,
+      "pct_fuera_de_plazo_real": 86.28113578241276,
+      "pct_graves_fuera_de_plazo": 95.4286803642425,
+      "n_subtriados": 3.11,
+      "replicas": 100,
+      "espera_media_graves_min_ic95": 8.694289387034031,
+      "espera_media_subtriados_min_ic95": 18.21265528309708,
+      "pct_graves_fuera_de_plazo_ic95": 0.6605232274716188
+    },
+    "nivel_estricto": {
+      "pacientes": 290.11,
+      "espera_media_min": 262.3385626603781,
+      "espera_media_graves_min": 7.137431252103487,
+      "espera_media_subtriados_min": 477.65704467353953,
+      "pct_fuera_de_plazo_real": 63.858176236289985,
+      "pct_graves_fuera_de_plazo": 18.229734797061894,
+      "n_subtriados": 3.11,
+      "replicas": 100,
+      "espera_media_graves_min_ic95": 0.34995882155492175,
+      "espera_media_subtriados_min_ic95": 52.09554947642794,
+      "pct_graves_fuera_de_plazo_ic95": 1.5067121247397872
+    },
+    "plazo": {
+      "pacientes": 290.11,
+      "espera_media_min": 221.20866772186832,
+      "espera_media_graves_min": 8.576951846155795,
+      "espera_media_subtriados_min": 277.0613156602847,
+      "pct_fuera_de_plazo_real": 76.94041517274489,
+      "pct_graves_fuera_de_plazo": 18.632315081204432,
+      "n_subtriados": 3.11,
+      "replicas": 100,
+      "espera_media_graves_min_ic95": 0.8707483829885636,
+      "espera_media_subtriados_min_ic95": 24.642312639592614,
+      "pct_graves_fuera_de_plazo_ic95": 1.4508698280522137
+    },
+    "plazo_vigia": {
+      "pacientes": 290.11,
+      "espera_media_min": 220.987563213933,
+      "espera_media_graves_min": 8.421183149763943,
+      "espera_media_subtriados_min": 244.6205940108002,
+      "pct_fuera_de_plazo_real": 76.84191319399667,
+      "pct_graves_fuera_de_plazo": 18.01064450107059,
+      "n_subtriados": 3.11,
+      "replicas": 100,
+      "espera_media_graves_min_ic95": 0.849297602473136,
+      "espera_media_subtriados_min_ic95": 23.232676764309396,
+      "pct_graves_fuera_de_plazo_ic95": 1.3984190731404478
+    }
+  },
+  "mas_subtriaje": {
+    "llegada": {
+      "pacientes": 289.93,
+      "espera_media_min": 19.632792134779276,
+      "espera_media_graves_min": 18.966775824446962,
+      "espera_media_subtriados_min": 19.353948853502505,
+      "pct_fuera_de_plazo_real": 17.894556825169303,
+      "pct_graves_fuera_de_plazo": 46.177666833132996,
+      "n_subtriados": 12.57,
+      "replicas": 100,
+      "espera_media_graves_min_ic95": 3.5171765094133556,
+      "espera_media_subtriados_min_ic95": 3.5386840673065505,
+      "pct_graves_fuera_de_plazo_ic95": 4.026718360448948
+    },
+    "nivel_estricto": {
+      "pacientes": 289.93,
+      "espera_media_min": 26.292236656535437,
+      "espera_media_graves_min": 3.030976145323883,
+      "espera_media_subtriados_min": 62.70070002134762,
+      "pct_fuera_de_plazo_real": 11.886994216462845,
+      "pct_graves_fuera_de_plazo": 9.574334235108143,
+      "n_subtriados": 12.57,
+      "replicas": 100,
+      "espera_media_graves_min_ic95": 0.16099606940322622,
+      "espera_media_subtriados_min_ic95": 14.56094842874958,
+      "pct_graves_fuera_de_plazo_ic95": 0.9258352048066684
+    },
+    "plazo": {
+      "pacientes": 289.93,
+      "espera_media_min": 23.48850301553018,
+      "espera_media_graves_min": 3.2780512907423263,
+      "espera_media_subtriados_min": 37.92211081385076,
+      "pct_fuera_de_plazo_real": 15.238290372690965,
+      "pct_graves_fuera_de_plazo": 10.091261866521805,
+      "n_subtriados": 12.57,
+      "replicas": 100,
+      "espera_media_graves_min_ic95": 0.25274365784044256,
+      "espera_media_subtriados_min_ic95": 5.991316175047388,
+      "pct_graves_fuera_de_plazo_ic95": 0.9928986161570764
+    },
+    "plazo_vigia": {
+      "pacientes": 289.93,
+      "espera_media_min": 23.438114350584826,
+      "espera_media_graves_min": 3.1255044050638316,
+      "espera_media_subtriados_min": 23.772769533315127,
+      "pct_fuera_de_plazo_real": 14.985845353692987,
+      "pct_graves_fuera_de_plazo": 9.550809966571615,
+      "n_subtriados": 12.57,
+      "replicas": 100,
+      "espera_media_graves_min_ic95": 0.23149815315377292,
+      "espera_media_subtriados_min_ic95": 4.714484983648896,
+      "pct_graves_fuera_de_plazo_ic95": 0.9472032911900714
+    }
+  }
+}

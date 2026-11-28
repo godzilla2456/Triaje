@@ -1,0 +1,41 @@
+{
+  "casos_prueba": 1068,
+  "arquitectura_mlp": "38 entradas -> 128 -> 64 -> 5 (ReLU, dropout 0.2)",
+  "parametros_mlp": 13573,
+  "epocas_entrenadas": 137,
+  "mejor_epoca": 122,
+  "random_forest": {
+    "accuracy": 0.9531835205992509,
+    "f1_macro": 0.9477875192983909,
+    "kappa_cuadratico": 0.9536369479179587,
+    "auc_roc_ovr": 0.9974889551659454,
+    "acierto_mas_menos_1": 0.9915730337078652
+  },
+  "mlp": {
+    "accuracy": 0.9428838951310862,
+    "f1_macro": 0.9512725930586988,
+    "kappa_cuadratico": 0.9592395304585826,
+    "auc_roc_ovr": 0.9967173655789832,
+    "acierto_mas_menos_1": 0.9971910112359551
+  },
+  "mlp_subtriaje": 0.02902621722846442,
+  "mlp_graves_detectados": 0.9722222222222222,
+  "segunda_opinion": {
+    "acuerdo_pct": 0.9372659176029963,
+    "accuracy_rf_cuando_hay_acuerdo": 0.978021978021978,
+    "accuracy_rf_cuando_hay_desacuerdo": 0.582089552238806,
+    "errores_rf_detectados_por_desacuerdo": 0.56,
+    "accuracy_promedio_rf_mlp": 0.9578651685393258,
+    "f1_macro_promedio_rf_mlp": 0.9633641248662682,
+    "sin_segunda_opinion": {
+      "derivados_a_revision_pct": 0.10580524344569288,
+      "accuracy_decisiones_automaticas": 0.9455497382198953,
+      "errores_del_sistema_que_quedan_en_derivados": 0.36585365853658536
+    },
+    "con_segunda_opinion": {
+      "derivados_a_revision_pct": 0.12453183520599251,
+      "accuracy_decisiones_automaticas": 0.946524064171123,
+      "errores_del_sistema_que_quedan_en_derivados": 0.3902439024390244
+    }
+  }
+}

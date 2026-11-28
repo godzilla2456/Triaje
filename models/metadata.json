@@ -1,0 +1,49 @@
+{
+  "creado_utc": "2026-11-26T02:51:53+00:00",
+  "versiones": {
+    "scikit-learn": "1.6.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3"
+  },
+  "modelo": {
+    "tipo": "RandomForestClassifier",
+    "n_estimators": 300,
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "umbral_confianza": 0.6,
+  "columnas": [
+    "Sex",
+    "Age",
+    "Injury",
+    "Chief_complain",
+    "Mental",
+    "Pain",
+    "NRS_pain",
+    "SBP",
+    "DBP",
+    "HR",
+    "RR",
+    "BT",
+    "Saturation"
+  ],
+  "numericas": [
+    "Age",
+    "SBP",
+    "DBP",
+    "HR",
+    "RR",
+    "BT",
+    "Saturation",
+    "NRS_pain"
+  ],
+  "medianas": {
+    "SBP": 131.0,
+    "DBP": 80.0,
+    "HR": 82.0,
+    "RR": 20.0,
+    "BT": 36.5,
+    "Saturation": 97.9,
+    "NRS_pain": 4.0
+  }
+}

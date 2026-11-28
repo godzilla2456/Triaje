@@ -1,0 +1,61 @@
+{
+  "numericas": [
+    "Age",
+    "SBP",
+    "DBP",
+    "HR",
+    "RR",
+    "BT",
+    "Saturation",
+    "NRS_pain"
+  ],
+  "categoricas": [
+    "Sex",
+    "Injury",
+    "Mental",
+    "Pain",
+    "Chief_complain"
+  ],
+  "niveles": {
+    "Sex": [
+      1,
+      2
+    ],
+    "Injury": [
+      1,
+      2
+    ],
+    "Mental": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Pain": [
+      0,
+      1
+    ],
+    "Chief_complain": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  }
+}

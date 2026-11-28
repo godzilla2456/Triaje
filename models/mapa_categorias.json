@@ -1,0 +1,22 @@
+{
+  "0": "cardiaco",
+  "1": "cefalea",
+  "2": "convulsion_sincope_vertigo",
+  "3": "dato_corrupto",
+  "4": "dermatologico",
+  "5": "digestivo",
+  "6": "dispositivos_procedimientos",
+  "7": "dolor_abdominal",
+  "8": "dolor_musculoesqueletico",
+  "9": "dolor_toracico",
+  "10": "ginecologico",
+  "11": "infeccioso_sistemico",
+  "12": "neurologico",
+  "13": "ocular",
+  "14": "otorrinolaringologico",
+  "15": "psiquiatrico",
+  "16": "respiratorio",
+  "17": "sangrado",
+  "18": "trauma_lesion",
+  "19": "urinario"
+}

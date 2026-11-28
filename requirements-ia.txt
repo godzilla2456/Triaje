@@ -1,0 +1,4 @@
+# Solo para REENTRENAR la red neuronal (src/entrenar_mlp.py).
+# La app NO lo necesita: ejecuta la red sin PyTorch. No lo incluyas en Streamlit Cloud.
+-r requirements.txt
+torch>=2.2
