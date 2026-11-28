@@ -412,8 +412,6 @@ def pantalla_cola():
 # ----------------------------------------------------------------------------- pantalla técnica
 def pantalla_metricas():
     st.header("Métricas y simulación (vista técnica)")
-    st.warning("Las métricas del modelo vienen del dataset de prueba; la simulación de la cola usa supuestos sintéticos. "
-               "Ninguna de las dos demuestra eficacia clínica.")
     ruta = DIR_MODELOS / "metricas_nucleo.json"
     if ruta.exists():
         m = json.loads(ruta.read_text(encoding="utf-8"))
