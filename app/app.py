@@ -462,7 +462,6 @@ with st.sidebar:
                       help="Envía el texto del resumen (sin nombre del paciente) a un LLM solo para mejorar la redacción.")
         st.divider()
         st.caption(f"Base de datos: {_bd['motor']}" + ("" if _bd["persistente"] else " (temporal)"))
-        st.caption("⚠ Demo con datos ficticios. No ingrese datos reales de pacientes.")
     if _bd["configurado_supabase"] and not _bd["persistente"]:
         st.warning("No se pudo conectar a la base de datos: los datos son temporales.", icon="⚠️")
         if TECNICO:
