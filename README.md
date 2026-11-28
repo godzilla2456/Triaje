@@ -4,9 +4,6 @@ Herramienta de **apoyo a la decisión** para el ingreso a urgencias. Estima el n
 signos vitales, dice **qué tan seguro está y qué medir primero**, y vigila la **cola de atención** para que nadie se quede esperando de más.
 Proyecto del curso *Inteligencia Artificial: Principios y Técnicas* — UPAO, 2026.
 
-> ⚠️ **No es un dispositivo médico.** Es un prototipo académico entrenado con un dataset mayormente sintético.
-> No usar con pacientes reales sin validación clínica local. No ingrese datos reales de pacientes en la demo.
-
 > **Vista de producción y vista técnica.** Por defecto la app muestra solo lo que necesita el personal: formulario, nivel KTAS y cola.
 > Para presentar la parte de IA (probabilidades, razonamiento del agente, métricas, simulación, demostración) abre la app con
 > `?modo=tecnico` al final de la dirección, por ejemplo `https://tu-app.streamlit.app/?modo=tecnico`.
@@ -113,16 +110,6 @@ src/red_neuronal.py     red neuronal con NumPy;  src/entrenar*.py  entrenamiento
 models/                 modelos, referencia.npz (pacientes de referencia), calibracion.json, métricas
 tests/ docs/ notebooks/ data/
 ```
-
-## Limitaciones
-- Dataset ≈ 82 % sintético (`docs/DATA_CARD.md`): el desempeño real puede ser menor. Las métricas de datos faltantes usan borrado al azar.
-- Los costos del subtriaje (5, 2.5, 1, 0.5, 0.25 por nivel real; sobretriaje 1) y los plazos son **supuestos de diseño**; se eligieron con el conjunto de validación, pero no los validó personal clínico.
-- El rango plausible tiene cobertura media ≈ 95 % *en promedio*, no por paciente ni por subgrupo.
-- La simulación usa llegadas Poisson, tiempos fijos y errores de triaje sintéticos.
-- El lector de texto usa reglas léxicas del español: no entiende todo lo que se puede escribir. La IA generativa es opcional y no se probó contra un servicio real (solo respuestas simuladas).
-- Entrenado con pacientes ≥ 16 años: **no usar en pediatría**. Sin autenticación ni cifrado en reposo.
-
-Ver `docs/MODEL_CARD.md`, `docs/DATA_CARD.md`, `docs/REGLAS_FUENTES.md`, `docs/EVALUACION_CRITICA.md` y `docs/REGISTRO_CAMBIOS.md`.
 
 ## Autores
 Arreátegui Gutiérrez Fabricio André · Chafloque Young Alexandra Ximena · Facundo Javier Laredo Cuba ·
